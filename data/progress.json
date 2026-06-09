@@ -1,0 +1,30 @@
+{
+  "perfiles": {
+    "p1": {
+      "nombre": "Tiziano",
+      "avatar": "P1"
+    },
+    "p2": {
+      "nombre": "Horacio",
+      "avatar": "P2"
+    }
+  },
+  "progreso": {
+    "p1": {
+      "algebra": {
+        "completados": []
+      },
+      "analisis": {
+        "completados": []
+      }
+    },
+    "p2": {
+      "algebra": {
+        "completados": []
+      },
+      "analisis": {
+        "completados": []
+      }
+    }
+  }
+}

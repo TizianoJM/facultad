@@ -1,0 +1,323 @@
+
+############################################################
+  Unidad 1: Límites
+############################################################
+  PDFs: sin video
+    PDF [OK]: https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-Limites.pdf
+    PDF [OK]: https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-Limites-laterales.pdf
+  Intervalos: https://www.youtube.com/watch?v=sE14r3UbjSQ
+  Entornos: https://www.youtube.com/watch?v=BHCmWf6rfGo
+  Definición e interpretación geométrica – Límites de variable y función, finitos e infinitos – parte 1: https://www.youtube.com/watch?v=csv9xdR2D1w
+  Límites de variable y función, finitos e infinitos – parte 2: https://www.youtube.com/watch?v=pgVlPHzEWM8
+  Límites laterales: https://www.youtube.com/watch?v=jpcDXzpAd4Q
+  Álgebra de límites: https://www.youtube.com/watch?v=Idjb7Vwfnuw
+  Cálculo de límites e indeterminadas: https://www.youtube.com/watch?v=gat7tc1xxNk
+  Condición de existencia de límite: https://www.youtube.com/watch?v=jwrnKP4XQ-A
+  Demostración límite notable con seno: https://www.youtube.com/watch?v=ZSiUTlz-ZQs
+  Demostración límite notable con tangente: https://www.youtube.com/watch?v=dTEUrMhptN8
+  Demostración límite notable e: https://www.youtube.com/watch?v=tXf6RjBGWG8
+  Paso al límite – Ejercicio a b c d e f g h: https://www.youtube.com/watch?v=YT2cUDFroEw
+  Indeterminadas – Racionalizar – Ejercicios a b: https://www.youtube.com/watch?v=MTJt-u6AoRc
+  Indeterminadas – Racionalizar – Ejercicios c d: https://www.youtube.com/watch?v=Xpasr0CRBdo
+  Indeterminadas – Factorizar – Ejercicio a: https://www.youtube.com/watch?v=p0TdJqJBXdc
+  Indeterminadas – Factorizar – Ejercicios b c: https://www.youtube.com/watch?v=Uu-qp6_0uW4
+  Indeterminadas – Factorizar – Ejercicios d e f: https://www.youtube.com/watch?v=4TOSfPijJR4
+  Indeterminadas – Factor común forzado – Ejercicios a b c: https://www.youtube.com/watch?v=Jh3fKn1HFvs
+  Indeterminadas – Factor común forzado – Ejercicios d e: https://www.youtube.com/watch?v=6NcRyw_CTBk
+  Indeterminadas – Factor común forzado – Ejercicicos f g: https://www.youtube.com/watch?v=b-88BXJwH-o
+  Indeterminadas – Factor común forzado – Ejercicio h: https://www.youtube.com/watch?v=VoLUlykgKOs
+  Indeterminadas – Utilizar identidades trigonométricas – Ejercicios a b: https://www.youtube.com/watch?v=9lYWghqBp6E
+  Indeterminadas – Utilizar identidades trigonométricas – Ejercicios c d: https://www.youtube.com/watch?v=g0y3WpCH5bo
+  Límites notables – Senos y tangentes – Ejercicios a b c d: https://www.youtube.com/watch?v=X4CjrMRyceI
+  Valoración y reseña: https://www.youtube.com/watch?v=svzpPkvOrqI
+  Límites notables – Senos y tangentes – Ejercicios e f: https://www.youtube.com/watch?v=pr0tNRlzuEg
+  Límites notables – Senos y tangentes – Ejercicios g h i j: https://www.youtube.com/watch?v=4vm4-ZFIZ5g
+  Límites notables – Exponenciales – Ejercicios a b: https://www.youtube.com/watch?v=B1HyHRWTlY0
+  Límites notables – Exponenciales – Ejercicios c d e: https://www.youtube.com/watch?v=Oq7dwtNVPCc
+  Límites notables – Exponenciales – Ejercicios f g: https://www.youtube.com/watch?v=iBl0p2pP5-0
+  Límites notables – Exponenciales – Ejercicios h i j: https://www.youtube.com/watch?v=wXHffd5lz24
+  Límites notables – Logaritmos – Ejercicios a b: https://www.youtube.com/watch?v=7CtH4n2bHII
+  Límites notables – Logaritmos – Ejercicios c d: https://www.youtube.com/watch?v=I0WQ8P-9EYY
+  Limites laterales – Funciones racionales – Ejercicios a b c d e f: https://www.youtube.com/watch?v=MeXmR8lKiRE
+  Limites laterales – Funciones racionales – Ejercicios g h i j: https://www.youtube.com/watch?v=hELhBn7vLxg
+  Limites laterales – Funciones racionales – Ejercicios k l m n: https://www.youtube.com/watch?v=SVZuR7EMRf0
+  Limites laterales – Funciones racionales – Ejercicios ñ o p q: https://www.youtube.com/watch?v=O4o8jICdcBk
+  Límites laterales – Otros casos – Ejercicios a b c d e f: https://www.youtube.com/watch?v=obZ5QVMtt0w
+  Límites laterales – Funciones por partes – Ejercicio a: https://www.youtube.com/watch?v=rFoX3g7WE6M
+  Límites laterales – Funciones por partes – Ejercicio b: https://www.youtube.com/watch?v=1Pl_yowuFmQ
+  Límites laterales – Funciones por partes – Ejercicio c: https://www.youtube.com/watch?v=UeAH16RRJkQ
+
+############################################################
+  Unidad 2: Continuidad
+############################################################
+  PDFs: sin video
+    PDF [OK]: https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-Continuidad.pdf
+  Función continua: https://www.youtube.com/watch?v=fpB0bf-fPfM
+  Tipos de discontinuidades: https://www.youtube.com/watch?v=Wq36bUTtyfw
+  Discontinuidad evitable: https://www.youtube.com/watch?v=jjH6lhAIC1A
+  Discontinuidad de 1er especie – Salto finito, infinito y asintótica: https://www.youtube.com/watch?v=e87RVyTlKLk
+  Discontinuidad de 2da especie: https://www.youtube.com/watch?v=GPAFnyLwbls
+  Ejercicio 1: https://www.youtube.com/watch?v=_6nFIZIlJbk
+  Ejercicio 2 a: https://www.youtube.com/watch?v=JNoZ0nfB_PY
+  Ejercicio 2 b: https://www.youtube.com/watch?v=qwewRRbmtpI
+  Ejercicio 2 c: https://www.youtube.com/watch?v=DCZnvWYH8T0
+  Teorema de Bolzano: https://www.youtube.com/watch?v=pY1M9UdzxrY
+  Teorema de Weierstrass: https://www.youtube.com/watch?v=UXHZcXYIxuw
+  Teorema del valor intermedio: https://www.youtube.com/watch?v=lz-zGPdDjJw
+
+############################################################
+  Unidad 3: Derivadas
+############################################################
+  PDFs: sin video
+    PDF [OK]: https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-Derivadas.pdf
+    PDF [OK]: https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Ejercicios-de-aplicacion-Derivadas-Recta-tangente-y-normal.pdf
+    PDF [OK]: https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Ejercicios-de-aplicacion-Derivadas-Maximos-minimos-crecimiento-y-decrecimiento.pdf
+  Interpretación de derivadas: https://www.youtube.com/watch?v=UmEJ95w8ONM
+  Definición e interpretación geométrica: https://www.youtube.com/watch?v=rySTgNhj93w
+  Derivada por definición – Ejercicio a: https://www.youtube.com/watch?v=UewtBKnr-bU
+  Derivada por definición – Ejercicio b: https://www.youtube.com/watch?v=4YmiGrFHCv0
+  Derivada por definición – Ejercicio c: https://www.youtube.com/watch?v=TY0AvFuE-G4
+  Derivada por definición – Ejercicio d: https://www.youtube.com/watch?v=uS4eVfi4qD4
+  Tabla de derivadas: https://www.youtube.com/watch?v=TAtznStja4M
+  Derivación inmediata – Ejercicios a b c d: https://www.youtube.com/watch?v=FyRLrmWvY-Q
+  Derivación inmediata – Ejercicios e f g: https://www.youtube.com/watch?v=8tci1OdtgAM
+  Derivación inmediata – Multiplicación y división: https://www.youtube.com/watch?v=D327qS02I3M
+  Derivación inmediata – Ejercicios h i j: https://www.youtube.com/watch?v=NzSyKOZCTpY
+  Derivación inmediata – Ejercicios k l: https://www.youtube.com/watch?v=b9sG_FpW3Dc
+  Derivación inmediata – Ejercicios m n: https://www.youtube.com/watch?v=dNcyO1z9sZw
+  Derivación inmediata – Ejercicios ñ o: https://www.youtube.com/watch?v=lnydSl3FVrY
+  Regla de la cadena – Composición de funciones: https://www.youtube.com/watch?v=yPqLJvK30Zw
+  Regla de la cadena pura – Ejercicios a b c d: https://www.youtube.com/watch?v=xVoLajxyI_A
+  Regla de la cadena pura – Ejercicios e f: https://www.youtube.com/watch?v=Mn2AzB4Tlf0
+  Regla de la cadena pura – Ejercicios g h: https://www.youtube.com/watch?v=5XtBjm0_RZs
+  Regla de la cadena combinados – Ejercicios a b c: https://www.youtube.com/watch?v=7f_kbqBs3aU
+  Regla de la cadena combinados – Ejercicios d e: https://www.youtube.com/watch?v=QJcAir43yIs
+  Valoración y reseña: https://www.youtube.com/watch?v=Rp5ZkRnLaRg
+  Regla de la cadena combinados – Ejercicio f: https://www.youtube.com/watch?v=I3JUbxSKI2M
+  Regla de la cadena combinados – Ejercicio g: https://www.youtube.com/watch?v=OVwMyJHYBz8
+  Regla de la cadena combinados – Ejercicio h: https://www.youtube.com/watch?v=kcmQzYWSd80
+  Derivación logarítmica – Ejercicio a: https://www.youtube.com/watch?v=cFVmynf76Lg
+  Derivación logarítmica – Ejercicios b c: https://www.youtube.com/watch?v=SophvYSdDRQ
+  Derivación logarítmica – Ejercicios d e: https://www.youtube.com/watch?v=GGBpEDSp_hI
+  Derivación logarítmica – Ejercicio f: https://www.youtube.com/watch?v=fBmnDgrzLd0
+  Derivación logarítmica – Ejercicios g h: https://www.youtube.com/watch?v=sOGsseRn9Bc
+  Caso especial – Ejercicio a: https://www.youtube.com/watch?v=4Et59_T8zho
+  Caso especial – Ejercicio b: https://www.youtube.com/watch?v=OuXZHuUyvvk
+  Derivadas implicitas – Ejercicios a b: https://www.youtube.com/watch?v=IJeF0IbgC3k
+  Derivadas implicitas – Ejercicios c d: https://www.youtube.com/watch?v=_ANi5SzSq9s
+  Derivadas implicitas – Ejercicios e f: https://www.youtube.com/watch?v=Wq5ibNq4V1s
+  Recta tangente y recta normal a un punto – Paso por paso: https://www.youtube.com/watch?v=Xq3nvTZ76Vg
+  Recta tangente y recta normal a un punto – Con ecuaciones: https://www.youtube.com/watch?v=uIGMKWsZN30
+  Recta tangente y recta normal – Ejercicio a: https://www.youtube.com/watch?v=YR5TgFnI6aM
+  Recta tangente y recta normal – Ejercicio b: https://www.youtube.com/watch?v=8GGagcisKbM
+  Recta tangente y recta normal – Ejercicio c: https://www.youtube.com/watch?v=wt-Witx8fxw
+  Recta tangente y recta normal – Ejercicio d: https://www.youtube.com/watch?v=qGMhLI9jccc
+  Máximos, mínimos, crecimiento y decrecimiento: https://www.youtube.com/watch?v=jTHh2cM-BKU
+  Máximos, mínimos, crecimiento y decrecimiento – Ejercicio a: https://www.youtube.com/watch?v=ex_y_J4Aq28
+  Máximos, mínimos, crecimiento y decrecimiento – Ejercicio b: https://www.youtube.com/watch?v=IedvBYdebSc
+  Máximos, mínimos, crecimiento y decrecimiento – Ejercicio c: https://www.youtube.com/watch?v=LNvDBiZMWv4
+  Máximos, mínimos, crecimiento y decrecimiento – Ejercicio d: https://www.youtube.com/watch?v=AIqOuKRUF8Q
+  Puntos de no derivabilidad: https://www.youtube.com/watch?v=mmdBEugbLP4
+  Derivada de una función constante – Demostración: https://www.youtube.com/watch?v=1I4Gbnr2VzI
+  Derivada de la función identidad – Demostración: https://www.youtube.com/watch?v=FWGZisQf0uY
+  Derivada de una constante por una función – Demostración: https://www.youtube.com/watch?v=DVi2qC0etCA
+  Derivada de la suma de funciones – Demostración: https://www.youtube.com/watch?v=PG3FGFsgtBk
+  Derivada de una función compuesta – Demostración: https://www.youtube.com/watch?v=N-l3GQrgwQ0
+  Derivada de la inversa de una función – Demostración: https://www.youtube.com/watch?v=1wU4djhlrNU
+  Derivada de una función potencial – Demostración: https://www.youtube.com/watch?v=GBk3bhhTJng
+  Derivada de la raíz enésima – Demostración: https://www.youtube.com/watch?v=pdtE1J3akbs
+  Derivada de un logaritmo – Demostración: https://www.youtube.com/watch?v=j2Fp0yCqPpk
+  Derivada del producto de funciones – Demostración: https://www.youtube.com/watch?v=68kpNcX1BFY
+  Derivada del cociente de funciones – Demostración: https://www.youtube.com/watch?v=iHX7hYhZZAI
+  Derivada del seno – Demostración: https://www.youtube.com/watch?v=Hd3UK8pwIzg
+  Derivada del coseno – Demostración: https://www.youtube.com/watch?v=DbAsJjyFe8k
+  Derivada de la tangente – Demostración: https://www.youtube.com/watch?v=BazvuoS2ReY
+  Derivada de la cosecante, secante, cotangente, arcoseno, arcocoseno y arcotangente – Demostración: https://www.youtube.com/watch?v=pfre1Unq-OA
+  Teorema de Rolle: https://www.youtube.com/watch?v=L6nEvPWeku4
+  Teorema del valor medio Lagrange: https://www.youtube.com/watch?v=THdn2fPND54
+  Teorema de Cauchy: https://www.youtube.com/watch?v=05n0Yn-9JuQ
+
+############################################################
+  Unidad 4: Análisis completo de función
+############################################################
+  PDFs: sin video
+    PDF [OK]: https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Teorico-Analisis-completo-de-funcion.pdf
+    PDF [OK]: https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-paridad.pdf
+    PDF [OK]: https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-dominio.pdf
+  Dominio – Teórico: https://www.youtube.com/watch?v=UCQKqiSQaUM
+  Dominio – Casos principales: https://www.youtube.com/watch?v=MId6cvwDITU
+  Dominio – Ejercicio 1 a b c d e f: https://www.youtube.com/watch?v=gi5VQBAq-jY
+  Dominio – Ejercicio 1 g: https://www.youtube.com/watch?v=HUreEfQgvy0
+  Dominio – Ejercicio 1 h i j k l: https://www.youtube.com/watch?v=9p7mGZCjiEw
+  Cortes con los ejes – Teórico: https://www.youtube.com/watch?v=eBuYKqofKpA
+  Cortes con los ejes – Ejemplos: https://www.youtube.com/watch?v=qjSqxdTdyJU
+  Tabla de signos – Teórico: https://www.youtube.com/watch?v=MJbMvKLt3Zg
+  Tabla de signos – Ejemplos: https://www.youtube.com/watch?v=YlD3NuvCv5Y
+  Simetría – Teórico: https://www.youtube.com/watch?v=5M_VfQW6Li8
+  Paridad de una función – Concepto: https://www.youtube.com/watch?v=30-PXXQWp90
+  Paridad – Ejercicio 1 a b c d: https://www.youtube.com/watch?v=EsVQTah9cLk
+  Continuidad – Teórico: https://www.youtube.com/watch?v=gYu38T3K7Dk
+  Continuidad – Ejemplos: https://www.youtube.com/watch?v=tcry9bWoSNg
+  Asíntotas – Teórico: https://www.youtube.com/watch?v=PhSMIAWeafI
+  Asíntotas verticales – Ejemplos: https://www.youtube.com/watch?v=e18bQzBJ1Jw
+  Asíntotas horizontales – Ejemplos: https://www.youtube.com/watch?v=PAZ5W1nVdDA
+  Asíntotas oblicuas – Ejemplos: https://www.youtube.com/watch?v=GnmgwapNvOQ
+  Máximos y mínimos – Teórico: https://www.youtube.com/watch?v=tf83AvgwaKU
+  Intervalos de crecimiento y decrecimiento – Teórico: https://www.youtube.com/watch?v=pnGkNiRrNrQ
+  Máximos, mínimos, crecimiento y decrecimiento – Ejemplo 1: https://www.youtube.com/watch?v=rKAcXeKhpUc
+  Máximos, mínimos, crecimiento y decrecimiento – Ejemplo 2: https://www.youtube.com/watch?v=ME2w5LS2uV4
+  Puntos de inflexión – Teórico: https://www.youtube.com/watch?v=HHyZ3YhD-mA
+  Concavidad y convexidad – Teórico: https://www.youtube.com/watch?v=E3xLVxqrOGc
+  Puntos de inflexión, concavidad y convexidad – Ejemplo 1: https://www.youtube.com/watch?v=Ez-gkCmL6Tc
+  Puntos de inflexión, concavidad y convexidad – Ejemplo 2: https://www.youtube.com/watch?v=yCBjy4H6LFs
+  Ejemplo 3: https://www.youtube.com/watch?v=IzcysbxEriY
+  Relación entre una función y sus derivadas: https://www.youtube.com/watch?v=PsNijGHYAG8
+  Ejemplo completo – Función racional – Parte 1: https://www.youtube.com/watch?v=ZqQNIk1jjEQ
+  Ejemplo completo – Función racional – Parte 2: https://www.youtube.com/watch?v=WQvugPEfKMY
+  Ejemplo completo – Función racional – Parte 3: https://www.youtube.com/watch?v=xCsu6kdxy1g
+  Ejemplo completo – Función racional – Parte 4: https://www.youtube.com/watch?v=h50QJ_KCJT8
+  Ejemplo completo – Función racional – Parte 5: https://www.youtube.com/watch?v=bgKTjdkESSU
+  Ejemplo completo – Función racional – Parte 6: https://www.youtube.com/watch?v=-tZUX0Fpkqw
+  Ejemplo completo – Función exponencial – Parte 1: https://www.youtube.com/watch?v=cU4GQJH85ZE
+  Ejemplo completo – Función exponencial – Parte 2: https://www.youtube.com/watch?v=h_F688iQ66Q
+  Ejemplo completo – Función exponencial – Parte 3: https://www.youtube.com/watch?v=f66FnNBklvQ
+  Ejemplo completo – Función logarítmica – Parte 1: https://www.youtube.com/watch?v=XfX6IB6t_Ak
+  Ejemplo completo – Función logarítmica – Parte 2: https://www.youtube.com/watch?v=GH9x1woZd2w
+  Ejemplo completo – Función logarítmica – Parte 3: https://www.youtube.com/watch?v=n1kg06vMuTU
+
+############################################################
+  Unidad 5: L’Hopital
+############################################################
+  PDFs: sin video
+    PDF [OK]: https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-LHopital.pdf
+  Introducción a los ejercicios: https://www.youtube.com/watch?v=g4PtXfJjBC4
+  Indeterminadas 0 sobre 0 y infinito sobre infinito – Ejercicio 1 a b: https://www.youtube.com/watch?v=yOho6UUvZ5A
+  Indeterminadas 0 sobre 0 y infinito sobre infinito – Ejercicio 1 c d: https://www.youtube.com/watch?v=A2ETYjgCNGU
+  Indeterminadas 0 por infinito – Ejercicio 2 a b: https://www.youtube.com/watch?v=rQ-zcDq5VTM
+  Indeterminadas 0 por infinito – Ejercicio 2 c d: https://www.youtube.com/watch?v=s5vLtboBiOM
+  Indeterminadas infinito menos infinito – Ejercicio 3 a b: https://www.youtube.com/watch?v=qeT5heBelp0
+  Indeterminadas infinito menos infinito – Ejercicio 3 c d: https://www.youtube.com/watch?v=odoHOFK6KU4
+  Indeterminadas 1^infinito, infinito^0 y 0^0 – Ejercicio 4 a: https://www.youtube.com/watch?v=3bYch4IW-FI
+  Indeterminadas 1^infinito, infinito^0 y 0^0 – Ejercicio 4 b: https://www.youtube.com/watch?v=Y9pqHSSOP5c
+  Indeterminadas 1^infinito, infinito^0 y 0^0 – Ejercicio 4 c: https://www.youtube.com/watch?v=LifmQjBv1dI
+  Indeterminadas 1^infinito, infinito^0 y 0^0 – Ejercicio 4 d: https://www.youtube.com/watch?v=2YYfqnoteZU
+  Introducción y demostración: https://www.youtube.com/watch?v=29RhUfKgBIM
+  Transformación de la indeterminada 0 por infinito: https://www.youtube.com/watch?v=hmTHePejsOA
+  Transformación de la indeterminada infinito menos infinito: https://www.youtube.com/watch?v=d03ii9Qcogc
+  Transformación de las indeterminadas 1^infinito, infinito^0 y 0^0: https://www.youtube.com/watch?v=n2hdCPrx6-k
+
+############################################################
+  Unidad 6: Integrales
+############################################################
+  PDFs: sin video
+    PDF [OK]: https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-1-Integrales-por-descomposicion-y-sustitucion.pdf
+    PDF [OK]: https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-2-Integrales-por-partes.pdf
+    PDF [OK]: https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-4-Integrales-trigonometricas-y-por-sustitucion-trigonometrica.pdf
+    PDF [OK]: https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-5-Integrales-irracionales-y-diferenciales-binomias.pdf
+    PDF [OK]: https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-3-Integrales-racionales-1.pdf
+  Teoría – Concepto: https://www.youtube.com/watch?v=WitrJf9vO_4
+  Teoría – Propiedades: https://www.youtube.com/watch?v=lht-bzrD_Ak
+  Descomposición – Ejercicios a b: https://www.youtube.com/watch?v=zMx6Lo6Ihtc
+  Decomposición – Ejercicios c d: https://www.youtube.com/watch?v=5vzjzmgDzwk
+  Sustitución – Ejercicios a b c d: https://www.youtube.com/watch?v=fFbquGsI5BU
+  Sustitución – Ejercicios e f: https://www.youtube.com/watch?v=UQwe5hmgBg8
+  Sustitución – Ejercicios g h: https://www.youtube.com/watch?v=C0hrdmLAJZY
+  Sustitución – Ejercicios i j: https://www.youtube.com/watch?v=H2CfHJJjDEY
+  Por partes – Demostración de la fórmula: https://www.youtube.com/watch?v=H4_8G1Z422M
+  Por partes – Regla ILATE: https://www.youtube.com/watch?v=tNCNenxPyoM
+  Por partes – Ejercicios a b c: https://www.youtube.com/watch?v=1T13ErDgInc
+  Valoración y reseña: https://www.youtube.com/watch?v=Rp5ZkRnLaRg
+  Por partes – Ejercicios d e f: https://www.youtube.com/watch?v=q4F_on9fQmc
+  Por partes – Ejercicios g h: https://www.youtube.com/watch?v=p6OYp86VLBM
+  Por partes – Ejercicios i j: https://www.youtube.com/watch?v=ZlJuXfnSnMc
+  Por partes – Ejercicio k: https://www.youtube.com/watch?v=K8M9WCCP2M4
+  Por partes – Ejercicio l: https://www.youtube.com/watch?v=o2QTiiA9UGw
+  Por partes – Ejercicio m: https://www.youtube.com/watch?v=Ryfi87nLEG0
+  Por partes – Ejercicio n: https://www.youtube.com/watch?v=dFqiDzNodzM
+  Racionales – Denominador de primer grado – Ejercicios a b c: https://www.youtube.com/watch?v=aJrbJdRaqHg
+  Racionales – Raíces reales y distintas – Ejercicio a: https://www.youtube.com/watch?v=zT1CgetBvTs
+  Racionales – Raíces reales y distintas – Ejercicio b: https://www.youtube.com/watch?v=qqOxJFbsOgA
+  Racionales – Raíces reales y distintas – Ejercicio c: https://www.youtube.com/watch?v=XHohsui8J5Q
+  Racionales – Raíces reales y múltiples – Ejercicio a: https://www.youtube.com/watch?v=xHh8ZHXqy7E
+  Racionales – Raíces reales y múltiples – Ejercicio b: https://www.youtube.com/watch?v=08TYme-S_-Q
+  Racionales – Raíces reales y múltiples – Ejercicio c: https://www.youtube.com/watch?v=rBA7_fONJ4A
+  Racionales – Raíces imaginarias – Numerador constante y denominador de segundo grado incompleto – Ejercicio a: https://www.youtube.com/watch?v=nzXDfq0kt9E
+  Racionales – Raíces imaginarias – Numerador constante y denominador de segundo grado incompleto – Ejercicio b: https://www.youtube.com/watch?v=9QlZQlcwal4
+  Racionales – Raíces imaginarias – Numerador constante y denominador de segundo grado completo – Ejercicio a: https://www.youtube.com/watch?v=p4mLlWfd3T8
+  Racionales – Raíces imaginarias – Numerador constante y denominador de segundo grado completo – Ejercicio b: https://www.youtube.com/watch?v=n9QEZsH6VBw
+  Racionales – Raíces imaginarias – Numerador constante y denominador de segundo grado completo – Ejercicio c: https://www.youtube.com/watch?v=tGL19uE7kxM
+  Racionales – Raíces imaginarias – Numerador de primer grado y denominador de segundo grado completo – Ejercicio a: https://www.youtube.com/watch?v=imwuriIW7Xw
+  Racionales – Raíces imaginarias – Numerador de primer grado y denominador de segundo grado completo – Ejericio b: https://www.youtube.com/watch?v=y59JgqLtObc
+  Racionales – Grado del numerador mayor que el del denominador – Demostración de fórmula: https://www.youtube.com/watch?v=5X_wzOktgA0
+  Racionales – Grado del numerador mayor que el del denominador – Ejercicio a: https://www.youtube.com/watch?v=Krdml7eoKes
+  Racionales – Grado del numerador mayor que el del denominador – Ejercicio b: https://www.youtube.com/watch?v=4PFy3Rk-0OE
+  Racionales – Grado del numerador mayor que el del denominador – Ejercicio c: https://www.youtube.com/watch?v=z_8S5A5mnBk
+  Trigonométricas – Ejercicios a b c: https://www.youtube.com/watch?v=pA6hDb9WjB4
+  Trigonométricas – Ejercicio d: https://www.youtube.com/watch?v=OYajqEmqkLk
+  Trigonométricas – Ejercicios e f: https://www.youtube.com/watch?v=jP6NOgKG7zE
+  Sustitución trigonométrica – Ejercicio a: https://www.youtube.com/watch?v=q6R5b_dkHBk
+  Sustitución trigonométrica – Ejercicio b: https://www.youtube.com/watch?v=pH_7-zg49OI
+  Sustitución trigonométrica – Ejercicio c: https://www.youtube.com/watch?v=qvHPHR4l2JY
+  Irracionales – Ejercicio a: https://www.youtube.com/watch?v=V7d7E3WqUeE
+  Irracionales – Ejercicio b: https://www.youtube.com/watch?v=60iLlWwmPIg
+  Irracionales – Ejercicio c: https://www.youtube.com/watch?v=hCXNNTlxakQ
+  Diferenciales binomias – Ejercicio a: https://www.youtube.com/watch?v=fUAD-l6Ib1g
+  Diferenciales binomias – Ejercicio b: https://www.youtube.com/watch?v=3a1vM4oDNmY
+  Diferenciales binomias – Ejercicio c: https://www.youtube.com/watch?v=oGHZHp3PHPQ
+  Diferenciales binomias – Ejercicio d: https://www.youtube.com/watch?v=Y3YxZSw1xLU
+
+############################################################
+  Unidad 7: Integrales definidas
+############################################################
+  PDFs: sin video
+    PDF [ERROR]: https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-Integrales-definidas-Areas.pdf
+    PDF [OK]: https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-Solidos-de-revolucion.pdf
+  Integrales definidas – Cálculo de áreas inferiores y superiores: https://www.youtube.com/watch?v=Z8sEFcfvB10
+  Suma de Riemann – Parte 1: https://www.youtube.com/watch?v=T2pyVIURRzs
+  Suma de Riemann – Parte 2: https://www.youtube.com/watch?v=Zee5UHY2N28
+  Propiedades de la integral definida: https://www.youtube.com/watch?v=yvtQCVF8WIc
+  Teorema del valor medio del cálculo integral: https://www.youtube.com/watch?v=nmPFI22Q7P0
+  Teorema fundamental del cálculo integral – Parte 1: https://www.youtube.com/watch?v=IA8_nd2wgv8
+  Teorema fundamental del cálculo integral – Parte 2: https://www.youtube.com/watch?v=WzyHmdDST_w
+  Regla de Barrow – Parte 1: https://www.youtube.com/watch?v=zJcuaOlBZNs
+  Regla de Barrow – Parte 2: https://www.youtube.com/watch?v=bmAkrY1JU8I
+  Área bajo la curva – Ejercicio a: https://www.youtube.com/watch?v=hnk9dpaGoEU
+  Área bajo la curva – Ejercicio b: https://www.youtube.com/watch?v=C1RLZufk9gc
+  Valoración y reseña: https://www.youtube.com/watch?v=svzpPkvOrqI
+  Área bajo la curva – Ejercicio c: https://www.youtube.com/watch?v=R0T20Ye6EOw
+  Área bajo la curva en funciones con paridad: https://www.youtube.com/watch?v=tDWgoNQ8ORQ
+  Área bajo la curva – Ejercicios d y e: https://www.youtube.com/watch?v=5nt9ckJpEeo
+  Área bajo la curva – Ejercicio f: https://www.youtube.com/watch?v=sVJN6OrBAzM
+  Área bajo la curva – Ejercicio g: https://www.youtube.com/watch?v=uv5tIxoO_90
+  Área bajo la curva – Ejercicio h: https://www.youtube.com/watch?v=gb5BLhabBF0
+  Área bajo la curva – Ejercicio i: https://www.youtube.com/watch?v=7CQfMQpXBIQ
+  Área bajo la curva – Ejercicio j: https://www.youtube.com/watch?v=zu1XBtI2PUg
+  Área entre curvas – Ejercicio a: https://www.youtube.com/watch?v=F9NRAJseTWc
+  Área entre curvas – Ejercicio b: https://www.youtube.com/watch?v=mAEa1vWsfPk
+  Área entre curvas – Ejercicio c: https://www.youtube.com/watch?v=0IOkx1PbVCw
+  Área entre curvas – Ejercicio d: https://www.youtube.com/watch?v=-hrDbavX0Mk
+  Área entre curvas – Ejercicio e: https://www.youtube.com/watch?v=Eelv9jLJGb8
+  Área entre curvas – Ejercicio f: https://www.youtube.com/watch?v=r3gmsKO9ugg
+  Volumen de sólido de revolución – Concepto y desarrollo de fórmula: https://www.youtube.com/watch?v=c0rQXqh2JfA
+  Volumen de sólido de revolución – Ejercicio 1 a: https://www.youtube.com/watch?v=NC3sSXh6Eug
+  Volumen de sólido de revolución – Ejercicio 1 b: https://www.youtube.com/watch?v=0I4hHYSwy3E
+  Volumen de sólido de revolución – Ejercicio 1 c: https://www.youtube.com/watch?v=af9eGlWg48g
+  Volumen de sólido de revolución – Ejercicios 1 d e: https://www.youtube.com/watch?v=RQ1Oc0eqIAQ
+
+############################################################
+  Unidad 8: Integrales impropias
+############################################################
+  PDFs: sin video
+    PDF [OK]: https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-Integrales-impropias.pdf
+  Integrales impropias – Concepto: https://www.youtube.com/watch?v=D1jKmSkOMgY
+  Integrales impropias – Ejercicio 1 a b: https://www.youtube.com/watch?v=dfsp30fZL_E
+  Integrales impropias – Ejercicio 1 c d e: https://www.youtube.com/watch?v=w4YpdlfDm10
+  Integrales impropias – Ejercicio 1 f: https://www.youtube.com/watch?v=51_5Qkzk40w
+  Integrales impropias – Ejercicio 1 g: https://www.youtube.com/watch?v=ZU4wyQywEc8
+  Integrales impropias – Ejercicio 1 h i: https://www.youtube.com/watch?v=g57NtDXVtyg
+  Integrales impropias – Ejercicio 1 j: https://www.youtube.com/watch?v=PIisRGCieLs
+  Integrales impropias – Ejercicio 1 j: https://www.youtube.com/watch?v=PIisRGCieLs
+  Método de comparación: https://www.youtube.com/watch?v=Cl61nCARk3A
+  Integrales impropias por comparación – Ejercicio 2 a b: https://www.youtube.com/watch?v=YBeQqWL2fMA
+  Integrales impropias por comparación – Ejercicio 2 c d: https://www.youtube.com/watch?v=DfVTvC-ZpW4
+  Integrales impropias por comparación – Ejercicio 2 e f: https://www.youtube.com/watch?v=hL6zIRxbZWc

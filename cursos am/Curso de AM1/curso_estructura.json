@@ -1,0 +1,1778 @@
+[
+  {
+    "unidad": "Unidad 1: Límites",
+    "lecciones": [
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/pdfs-6/",
+        "texto": "PDFs",
+        "youtube": null,
+        "pdfs": [
+          {
+            "url": "https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-Limites.pdf",
+            "texto": "Practico-Limites.pdf",
+            "descargado": true
+          },
+          {
+            "url": "https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-Limites-laterales.pdf",
+            "texto": "Practico-Limites-laterales.pdf",
+            "descargado": true
+          }
+        ]
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/intervalos-2/",
+        "texto": "Intervalos",
+        "youtube": "https://www.youtube.com/watch?v=sE14r3UbjSQ",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/entornos-2/",
+        "texto": "Entornos",
+        "youtube": "https://www.youtube.com/watch?v=BHCmWf6rfGo",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/definicion-e-interpretacion-geometrica-limites-de-variable-y-funcion-finitos-e-infinitos-parte-1-2/",
+        "texto": "Definición e interpretación geométrica – Límites de variable y función, finitos e infinitos – parte 1",
+        "youtube": "https://www.youtube.com/watch?v=csv9xdR2D1w",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-de-variable-y-funcion-finitos-e-infinitos-parte-2-2/",
+        "texto": "Límites de variable y función, finitos e infinitos – parte 2",
+        "youtube": "https://www.youtube.com/watch?v=pgVlPHzEWM8",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-laterales-2/",
+        "texto": "Límites laterales",
+        "youtube": "https://www.youtube.com/watch?v=jpcDXzpAd4Q",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/algebra-de-limites-2/",
+        "texto": "Álgebra de límites",
+        "youtube": "https://www.youtube.com/watch?v=Idjb7Vwfnuw",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/calculo-de-limites-e-indeterminadas-2/",
+        "texto": "Cálculo de límites e indeterminadas",
+        "youtube": "https://www.youtube.com/watch?v=gat7tc1xxNk",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/condicion-de-existencia-de-limite-2/",
+        "texto": "Condición de existencia de límite",
+        "youtube": "https://www.youtube.com/watch?v=jwrnKP4XQ-A",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/demostracion-limite-notable-con-seno-2/",
+        "texto": "Demostración límite notable con seno",
+        "youtube": "https://www.youtube.com/watch?v=ZSiUTlz-ZQs",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/demostracion-limite-notable-con-tangente-2/",
+        "texto": "Demostración límite notable con tangente",
+        "youtube": "https://www.youtube.com/watch?v=dTEUrMhptN8",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/demostracion-limite-notable-e-2/",
+        "texto": "Demostración límite notable e",
+        "youtube": "https://www.youtube.com/watch?v=tXf6RjBGWG8",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/paso-al-limite-ejercicio-a-b-c-d-e-f-g-h/",
+        "texto": "Paso al límite – Ejercicio a b c d e f g h",
+        "youtube": "https://www.youtube.com/watch?v=YT2cUDFroEw",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-racionalizar-ejercicios-a-b-2/",
+        "texto": "Indeterminadas – Racionalizar – Ejercicios a b",
+        "youtube": "https://www.youtube.com/watch?v=MTJt-u6AoRc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-racionalizar-ejercicios-c-d-2/",
+        "texto": "Indeterminadas – Racionalizar – Ejercicios c d",
+        "youtube": "https://www.youtube.com/watch?v=Xpasr0CRBdo",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-factorizar-ejercicio-a-2/",
+        "texto": "Indeterminadas – Factorizar – Ejercicio a",
+        "youtube": "https://www.youtube.com/watch?v=p0TdJqJBXdc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-factorizar-ejercicios-b-c-2/",
+        "texto": "Indeterminadas – Factorizar – Ejercicios b c",
+        "youtube": "https://www.youtube.com/watch?v=Uu-qp6_0uW4",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-factorizar-ejercicios-d-e-f-2/",
+        "texto": "Indeterminadas – Factorizar – Ejercicios d e f",
+        "youtube": "https://www.youtube.com/watch?v=4TOSfPijJR4",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-factor-comun-forzado-ejercicios-a-b-c-2/",
+        "texto": "Indeterminadas – Factor común forzado – Ejercicios a b c",
+        "youtube": "https://www.youtube.com/watch?v=Jh3fKn1HFvs",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-factor-comun-forzado-ejercicios-d-e-2/",
+        "texto": "Indeterminadas – Factor común forzado – Ejercicios d e",
+        "youtube": "https://www.youtube.com/watch?v=6NcRyw_CTBk",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-factor-comun-forzado-ejercicicos-f-g-2/",
+        "texto": "Indeterminadas – Factor común forzado – Ejercicicos f g",
+        "youtube": "https://www.youtube.com/watch?v=b-88BXJwH-o",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-factor-comun-forzado-ejercicio-h-2/",
+        "texto": "Indeterminadas – Factor común forzado – Ejercicio h",
+        "youtube": "https://www.youtube.com/watch?v=VoLUlykgKOs",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-utilizar-identidades-trigonometricas-ejercicios-a-b-2/",
+        "texto": "Indeterminadas – Utilizar identidades trigonométricas – Ejercicios a b",
+        "youtube": "https://www.youtube.com/watch?v=9lYWghqBp6E",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-utilizar-identidades-trigonometricas-ejercicios-c-d-2/",
+        "texto": "Indeterminadas – Utilizar identidades trigonométricas – Ejercicios c d",
+        "youtube": "https://www.youtube.com/watch?v=g0y3WpCH5bo",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-notables-senos-y-tangentes-ejercicios-a-b-c-d-2/",
+        "texto": "Límites notables – Senos y tangentes – Ejercicios a b c d",
+        "youtube": "https://www.youtube.com/watch?v=X4CjrMRyceI",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/valoracion-y-resena-19/",
+        "texto": "Valoración y reseña",
+        "youtube": "https://www.youtube.com/watch?v=svzpPkvOrqI",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-notables-senos-y-tangentes-ejercicios-e-f-2/",
+        "texto": "Límites notables – Senos y tangentes – Ejercicios e f",
+        "youtube": "https://www.youtube.com/watch?v=pr0tNRlzuEg",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-notables-senos-y-tangentes-ejercicios-g-h-i-j-2/",
+        "texto": "Límites notables – Senos y tangentes – Ejercicios g h i j",
+        "youtube": "https://www.youtube.com/watch?v=4vm4-ZFIZ5g",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-notables-exponenciales-ejercicios-a-b-2/",
+        "texto": "Límites notables – Exponenciales – Ejercicios a b",
+        "youtube": "https://www.youtube.com/watch?v=B1HyHRWTlY0",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-notables-exponenciales-ejercicios-c-d-e-2/",
+        "texto": "Límites notables – Exponenciales – Ejercicios c d e",
+        "youtube": "https://www.youtube.com/watch?v=Oq7dwtNVPCc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-notables-exponenciales-ejercicios-f-g-2/",
+        "texto": "Límites notables – Exponenciales – Ejercicios f g",
+        "youtube": "https://www.youtube.com/watch?v=iBl0p2pP5-0",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-notables-exponenciales-ejercicios-h-i-j-2/",
+        "texto": "Límites notables – Exponenciales – Ejercicios h i j",
+        "youtube": "https://www.youtube.com/watch?v=wXHffd5lz24",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-notables-logaritmos-ejercicios-a-b-2/",
+        "texto": "Límites notables – Logaritmos – Ejercicios a b",
+        "youtube": "https://www.youtube.com/watch?v=7CtH4n2bHII",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-notables-logaritmos-ejercicios-c-d-2/",
+        "texto": "Límites notables – Logaritmos – Ejercicios c d",
+        "youtube": "https://www.youtube.com/watch?v=I0WQ8P-9EYY",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-laterales-funciones-racionales-ejercicios-a-b-c-d-e-f-2/",
+        "texto": "Limites laterales – Funciones racionales – Ejercicios a b c d e f",
+        "youtube": "https://www.youtube.com/watch?v=MeXmR8lKiRE",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-laterales-funciones-racionales-ejercicios-g-h-i-j-2/",
+        "texto": "Limites laterales – Funciones racionales – Ejercicios g h i j",
+        "youtube": "https://www.youtube.com/watch?v=hELhBn7vLxg",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-laterales-funciones-racionales-ejercicios-k-l-m-n-2/",
+        "texto": "Limites laterales – Funciones racionales – Ejercicios k l m n",
+        "youtube": "https://www.youtube.com/watch?v=SVZuR7EMRf0",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-laterales-funciones-racionales-ejercicios-n-o-p-q-2/",
+        "texto": "Limites laterales – Funciones racionales – Ejercicios ñ o p q",
+        "youtube": "https://www.youtube.com/watch?v=O4o8jICdcBk",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-laterales-otros-casos-ejercicios-a-b-c-d-e-f-2/",
+        "texto": "Límites laterales – Otros casos – Ejercicios a b c d e f",
+        "youtube": "https://www.youtube.com/watch?v=obZ5QVMtt0w",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-laterales-funciones-por-partes-ejercicio-a-2/",
+        "texto": "Límites laterales – Funciones por partes – Ejercicio a",
+        "youtube": "https://www.youtube.com/watch?v=rFoX3g7WE6M",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-laterales-funciones-por-partes-ejercicio-b-2/",
+        "texto": "Límites laterales – Funciones por partes – Ejercicio b",
+        "youtube": "https://www.youtube.com/watch?v=1Pl_yowuFmQ",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/limites-laterales-funciones-por-partes-ejercicio-c-2/",
+        "texto": "Límites laterales – Funciones por partes – Ejercicio c",
+        "youtube": "https://www.youtube.com/watch?v=UeAH16RRJkQ",
+        "pdfs": []
+      }
+    ]
+  },
+  {
+    "unidad": "Unidad 2: Continuidad",
+    "lecciones": [
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/pdfs-7/",
+        "texto": "PDFs",
+        "youtube": null,
+        "pdfs": [
+          {
+            "url": "https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-Continuidad.pdf",
+            "texto": "Practico-Continuidad.pdf",
+            "descargado": true
+          }
+        ]
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/funcion-continua-2/",
+        "texto": "Función continua",
+        "youtube": "https://www.youtube.com/watch?v=fpB0bf-fPfM",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/tipos-de-discontinuidades-2/",
+        "texto": "Tipos de discontinuidades",
+        "youtube": "https://www.youtube.com/watch?v=Wq36bUTtyfw",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/discontinuidad-evitable-2/",
+        "texto": "Discontinuidad evitable",
+        "youtube": "https://www.youtube.com/watch?v=jjH6lhAIC1A",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/discontinuidad-de-1er-especie-salto-finito-infinito-y-asintotica-2/",
+        "texto": "Discontinuidad de 1er especie – Salto finito, infinito y asintótica",
+        "youtube": "https://www.youtube.com/watch?v=e87RVyTlKLk",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/discontinuidad-de-2da-especie-2/",
+        "texto": "Discontinuidad de 2da especie",
+        "youtube": "https://www.youtube.com/watch?v=GPAFnyLwbls",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/ejercicio-1-3/",
+        "texto": "Ejercicio 1",
+        "youtube": "https://www.youtube.com/watch?v=_6nFIZIlJbk",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/ejercicio-2-a-2/",
+        "texto": "Ejercicio 2 a",
+        "youtube": "https://www.youtube.com/watch?v=JNoZ0nfB_PY",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/ejercicio-2-b-2/",
+        "texto": "Ejercicio 2 b",
+        "youtube": "https://www.youtube.com/watch?v=qwewRRbmtpI",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/ejercicio-2-c-2/",
+        "texto": "Ejercicio 2 c",
+        "youtube": "https://www.youtube.com/watch?v=DCZnvWYH8T0",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/teorema-de-bolzano-2/",
+        "texto": "Teorema de Bolzano",
+        "youtube": "https://www.youtube.com/watch?v=pY1M9UdzxrY",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/teorema-de-weierstrass-2/",
+        "texto": "Teorema de Weierstrass",
+        "youtube": "https://www.youtube.com/watch?v=UXHZcXYIxuw",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/teorema-del-valor-intermedio-2/",
+        "texto": "Teorema del valor intermedio",
+        "youtube": "https://www.youtube.com/watch?v=lz-zGPdDjJw",
+        "pdfs": []
+      }
+    ]
+  },
+  {
+    "unidad": "Unidad 3: Derivadas",
+    "lecciones": [
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/pdfs-8/",
+        "texto": "PDFs",
+        "youtube": null,
+        "pdfs": [
+          {
+            "url": "https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-Derivadas.pdf",
+            "texto": "Practico-Derivadas.pdf",
+            "descargado": true
+          },
+          {
+            "url": "https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Ejercicios-de-aplicacion-Derivadas-Recta-tangente-y-normal.pdf",
+            "texto": "Ejercicios-de-aplicacion-Derivadas-Recta-tangente-y-normal.pdf",
+            "descargado": true
+          },
+          {
+            "url": "https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Ejercicios-de-aplicacion-Derivadas-Maximos-minimos-crecimiento-y-decrecimiento.pdf",
+            "texto": "Ejercicios-de-aplicacion-Derivadas-Maximos-minimos-crecimiento-y-decrecimiento.pdf",
+            "descargado": true
+          }
+        ]
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/interpretacion-de-derivadas-2/",
+        "texto": "Interpretación de derivadas",
+        "youtube": "https://www.youtube.com/watch?v=UmEJ95w8ONM",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/definicion-e-interpretacion-geometrica-2/",
+        "texto": "Definición e interpretación geométrica",
+        "youtube": "https://www.youtube.com/watch?v=rySTgNhj93w",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-por-definicion-ejercicio-a-2/",
+        "texto": "Derivada por definición – Ejercicio a",
+        "youtube": "https://www.youtube.com/watch?v=UewtBKnr-bU",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-por-definicion-ejercicio-b-2/",
+        "texto": "Derivada por definición – Ejercicio b",
+        "youtube": "https://www.youtube.com/watch?v=4YmiGrFHCv0",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-por-definicion-ejercicio-c-2/",
+        "texto": "Derivada por definición – Ejercicio c",
+        "youtube": "https://www.youtube.com/watch?v=TY0AvFuE-G4",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-por-definicion-ejercicio-d-2/",
+        "texto": "Derivada por definición – Ejercicio d",
+        "youtube": "https://www.youtube.com/watch?v=uS4eVfi4qD4",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/tabla-de-derivadas-2/",
+        "texto": "Tabla de derivadas",
+        "youtube": "https://www.youtube.com/watch?v=TAtznStja4M",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivacion-inmediata-ejercicios-a-b-c-d-2/",
+        "texto": "Derivación inmediata – Ejercicios a b c d",
+        "youtube": "https://www.youtube.com/watch?v=FyRLrmWvY-Q",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivacion-inmediata-ejercicios-e-f-g-2/",
+        "texto": "Derivación inmediata – Ejercicios e f g",
+        "youtube": "https://www.youtube.com/watch?v=8tci1OdtgAM",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivacion-inmediata-multiplicacion-y-division-2/",
+        "texto": "Derivación inmediata – Multiplicación y división",
+        "youtube": "https://www.youtube.com/watch?v=D327qS02I3M",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivacion-inmediata-ejercicios-h-i-j-2/",
+        "texto": "Derivación inmediata – Ejercicios h i j",
+        "youtube": "https://www.youtube.com/watch?v=NzSyKOZCTpY",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivacion-inmediata-ejercicios-k-l-2/",
+        "texto": "Derivación inmediata – Ejercicios k l",
+        "youtube": "https://www.youtube.com/watch?v=b9sG_FpW3Dc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivacion-inmediata-ejercicios-m-n-2/",
+        "texto": "Derivación inmediata – Ejercicios m n",
+        "youtube": "https://www.youtube.com/watch?v=dNcyO1z9sZw",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivacion-inmediata-ejercicios-n-o-2/",
+        "texto": "Derivación inmediata – Ejercicios ñ o",
+        "youtube": "https://www.youtube.com/watch?v=lnydSl3FVrY",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/regla-de-la-cadena-composicion-de-funciones-2/",
+        "texto": "Regla de la cadena – Composición de funciones",
+        "youtube": "https://www.youtube.com/watch?v=yPqLJvK30Zw",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/regla-de-la-cadena-pura-ejercicios-a-b-c-d-2/",
+        "texto": "Regla de la cadena pura – Ejercicios a b c d",
+        "youtube": "https://www.youtube.com/watch?v=xVoLajxyI_A",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/regla-de-la-cadena-pura-ejercicios-e-f-2/",
+        "texto": "Regla de la cadena pura – Ejercicios e f",
+        "youtube": "https://www.youtube.com/watch?v=Mn2AzB4Tlf0",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/regla-de-la-cadena-pura-ejercicios-g-h-2/",
+        "texto": "Regla de la cadena pura – Ejercicios g h",
+        "youtube": "https://www.youtube.com/watch?v=5XtBjm0_RZs",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/regla-de-la-cadena-combinados-ejercicios-a-b-c-2/",
+        "texto": "Regla de la cadena combinados – Ejercicios a b c",
+        "youtube": "https://www.youtube.com/watch?v=7f_kbqBs3aU",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/regla-de-la-cadena-combinados-ejercicios-d-e-2/",
+        "texto": "Regla de la cadena combinados – Ejercicios d e",
+        "youtube": "https://www.youtube.com/watch?v=QJcAir43yIs",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/valoracion-y-resena-20/",
+        "texto": "Valoración y reseña",
+        "youtube": "https://www.youtube.com/watch?v=Rp5ZkRnLaRg",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/regla-de-la-cadena-combinados-ejercicio-f-2/",
+        "texto": "Regla de la cadena combinados – Ejercicio f",
+        "youtube": "https://www.youtube.com/watch?v=I3JUbxSKI2M",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/regla-de-la-cadena-combinados-ejercicio-g-2/",
+        "texto": "Regla de la cadena combinados – Ejercicio g",
+        "youtube": "https://www.youtube.com/watch?v=OVwMyJHYBz8",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/regla-de-la-cadena-combinados-ejercicio-h-2/",
+        "texto": "Regla de la cadena combinados – Ejercicio h",
+        "youtube": "https://www.youtube.com/watch?v=kcmQzYWSd80",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivacion-logaritmica-ejercicio-a-2/",
+        "texto": "Derivación logarítmica – Ejercicio a",
+        "youtube": "https://www.youtube.com/watch?v=cFVmynf76Lg",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivacion-logaritmica-ejercicios-b-c-2/",
+        "texto": "Derivación logarítmica – Ejercicios b c",
+        "youtube": "https://www.youtube.com/watch?v=SophvYSdDRQ",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivacion-logaritmica-ejercicios-d-e-2/",
+        "texto": "Derivación logarítmica – Ejercicios d e",
+        "youtube": "https://www.youtube.com/watch?v=GGBpEDSp_hI",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivacion-logaritmica-ejercicio-f-2/",
+        "texto": "Derivación logarítmica – Ejercicio f",
+        "youtube": "https://www.youtube.com/watch?v=fBmnDgrzLd0",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivacion-logaritmica-ejercicios-g-h-2/",
+        "texto": "Derivación logarítmica – Ejercicios g h",
+        "youtube": "https://www.youtube.com/watch?v=sOGsseRn9Bc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/caso-especial-ejercicio-a-2/",
+        "texto": "Caso especial – Ejercicio a",
+        "youtube": "https://www.youtube.com/watch?v=4Et59_T8zho",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/caso-especial-ejercicio-b-2/",
+        "texto": "Caso especial – Ejercicio b",
+        "youtube": "https://www.youtube.com/watch?v=OuXZHuUyvvk",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivadas-implicitas-ejercicios-a-b-2/",
+        "texto": "Derivadas implicitas – Ejercicios a b",
+        "youtube": "https://www.youtube.com/watch?v=IJeF0IbgC3k",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivadas-implicitas-ejercicios-c-d-2/",
+        "texto": "Derivadas implicitas – Ejercicios c d",
+        "youtube": "https://www.youtube.com/watch?v=_ANi5SzSq9s",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivadas-implicitas-ejercicios-e-f-2/",
+        "texto": "Derivadas implicitas – Ejercicios e f",
+        "youtube": "https://www.youtube.com/watch?v=Wq5ibNq4V1s",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/recta-tangente-y-recta-normal-a-un-punto-paso-por-paso-2/",
+        "texto": "Recta tangente y recta normal a un punto – Paso por paso",
+        "youtube": "https://www.youtube.com/watch?v=Xq3nvTZ76Vg",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/recta-tangente-y-recta-normal-a-un-punto-con-ecuaciones-2/",
+        "texto": "Recta tangente y recta normal a un punto – Con ecuaciones",
+        "youtube": "https://www.youtube.com/watch?v=uIGMKWsZN30",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/recta-tangente-y-recta-normal-ejercicio-a-2/",
+        "texto": "Recta tangente y recta normal – Ejercicio a",
+        "youtube": "https://www.youtube.com/watch?v=YR5TgFnI6aM",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/recta-tangente-y-recta-normal-ejercicio-b-2/",
+        "texto": "Recta tangente y recta normal – Ejercicio b",
+        "youtube": "https://www.youtube.com/watch?v=8GGagcisKbM",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/recta-tangente-y-recta-normal-ejercicio-c-2/",
+        "texto": "Recta tangente y recta normal – Ejercicio c",
+        "youtube": "https://www.youtube.com/watch?v=wt-Witx8fxw",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/recta-tangente-y-recta-normal-ejercicio-d-2/",
+        "texto": "Recta tangente y recta normal – Ejercicio d",
+        "youtube": "https://www.youtube.com/watch?v=qGMhLI9jccc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/maximos-minimos-crecimiento-y-decrecimiento-2/",
+        "texto": "Máximos, mínimos, crecimiento y decrecimiento",
+        "youtube": "https://www.youtube.com/watch?v=jTHh2cM-BKU",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/maximos-minimos-crecimiento-y-decrecimiento-ejercicio-a-2/",
+        "texto": "Máximos, mínimos, crecimiento y decrecimiento – Ejercicio a",
+        "youtube": "https://www.youtube.com/watch?v=ex_y_J4Aq28",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/maximos-minimos-crecimiento-y-decrecimiento-ejercicio-b-2/",
+        "texto": "Máximos, mínimos, crecimiento y decrecimiento – Ejercicio b",
+        "youtube": "https://www.youtube.com/watch?v=IedvBYdebSc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/maximos-minimos-crecimiento-y-decrecimiento-ejercicio-c-2/",
+        "texto": "Máximos, mínimos, crecimiento y decrecimiento – Ejercicio c",
+        "youtube": "https://www.youtube.com/watch?v=LNvDBiZMWv4",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/maximos-minimos-crecimiento-y-decrecimiento-ejercicio-d-2/",
+        "texto": "Máximos, mínimos, crecimiento y decrecimiento – Ejercicio d",
+        "youtube": "https://www.youtube.com/watch?v=AIqOuKRUF8Q",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/puntos-de-no-derivabilidad-2/",
+        "texto": "Puntos de no derivabilidad",
+        "youtube": "https://www.youtube.com/watch?v=mmdBEugbLP4",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-de-una-funcion-constante-demostracion-2/",
+        "texto": "Derivada de una función constante – Demostración",
+        "youtube": "https://www.youtube.com/watch?v=1I4Gbnr2VzI",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-de-la-funcion-identidad-demostracion-2/",
+        "texto": "Derivada de la función identidad – Demostración",
+        "youtube": "https://www.youtube.com/watch?v=FWGZisQf0uY",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-de-una-constante-por-una-funcion-demostracion-2/",
+        "texto": "Derivada de una constante por una función – Demostración",
+        "youtube": "https://www.youtube.com/watch?v=DVi2qC0etCA",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-de-la-suma-de-funciones-demostracion-2/",
+        "texto": "Derivada de la suma de funciones – Demostración",
+        "youtube": "https://www.youtube.com/watch?v=PG3FGFsgtBk",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-de-una-funcion-compuesta-demostracion-2/",
+        "texto": "Derivada de una función compuesta – Demostración",
+        "youtube": "https://www.youtube.com/watch?v=N-l3GQrgwQ0",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-de-la-inversa-de-una-funcion-demostracion-2/",
+        "texto": "Derivada de la inversa de una función – Demostración",
+        "youtube": "https://www.youtube.com/watch?v=1wU4djhlrNU",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-de-una-funcion-potencial-demostracion-2/",
+        "texto": "Derivada de una función potencial – Demostración",
+        "youtube": "https://www.youtube.com/watch?v=GBk3bhhTJng",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-de-la-raiz-enesima-demostracion-2/",
+        "texto": "Derivada de la raíz enésima – Demostración",
+        "youtube": "https://www.youtube.com/watch?v=pdtE1J3akbs",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-de-un-logaritmo-demostracion-2/",
+        "texto": "Derivada de un logaritmo – Demostración",
+        "youtube": "https://www.youtube.com/watch?v=j2Fp0yCqPpk",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-del-producto-de-funciones-demostracion-2/",
+        "texto": "Derivada del producto de funciones – Demostración",
+        "youtube": "https://www.youtube.com/watch?v=68kpNcX1BFY",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-del-cociente-de-funciones-demostracion-2/",
+        "texto": "Derivada del cociente de funciones – Demostración",
+        "youtube": "https://www.youtube.com/watch?v=iHX7hYhZZAI",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-del-seno-demostracion-2/",
+        "texto": "Derivada del seno – Demostración",
+        "youtube": "https://www.youtube.com/watch?v=Hd3UK8pwIzg",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-del-coseno-demostracion-2/",
+        "texto": "Derivada del coseno – Demostración",
+        "youtube": "https://www.youtube.com/watch?v=DbAsJjyFe8k",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-de-la-tangente-demostracion-2/",
+        "texto": "Derivada de la tangente – Demostración",
+        "youtube": "https://www.youtube.com/watch?v=BazvuoS2ReY",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/derivada-de-la-cosecante-secante-cotangente-arcoseno-arcocoseno-y-arcotangente-demostracion-2/",
+        "texto": "Derivada de la cosecante, secante, cotangente, arcoseno, arcocoseno y arcotangente – Demostración",
+        "youtube": "https://www.youtube.com/watch?v=pfre1Unq-OA",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/teorema-de-rolle-2/",
+        "texto": "Teorema de Rolle",
+        "youtube": "https://www.youtube.com/watch?v=L6nEvPWeku4",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/teorema-del-valor-medio-lagrange-2/",
+        "texto": "Teorema del valor medio Lagrange",
+        "youtube": "https://www.youtube.com/watch?v=THdn2fPND54",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/teorema-de-cauchy-2/",
+        "texto": "Teorema de Cauchy",
+        "youtube": "https://www.youtube.com/watch?v=05n0Yn-9JuQ",
+        "pdfs": []
+      }
+    ]
+  },
+  {
+    "unidad": "Unidad 4: Análisis completo de función",
+    "lecciones": [
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/pdfs-9/",
+        "texto": "PDFs",
+        "youtube": null,
+        "pdfs": [
+          {
+            "url": "https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Teorico-Analisis-completo-de-funcion.pdf",
+            "texto": "Teorico-Analisis-completo-de-funcion.pdf",
+            "descargado": true
+          },
+          {
+            "url": "https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-paridad.pdf",
+            "texto": "Practico-paridad.pdf",
+            "descargado": true
+          },
+          {
+            "url": "https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-dominio.pdf",
+            "texto": "Practico-dominio.pdf",
+            "descargado": true
+          }
+        ]
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/dominio-teorico-2/",
+        "texto": "Dominio – Teórico",
+        "youtube": "https://www.youtube.com/watch?v=UCQKqiSQaUM",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/dominio-casos-principales-2/",
+        "texto": "Dominio – Casos principales",
+        "youtube": "https://www.youtube.com/watch?v=MId6cvwDITU",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/dominio-ejercicio-1-a-b-c-d-e-f-2/",
+        "texto": "Dominio – Ejercicio 1 a b c d e f",
+        "youtube": "https://www.youtube.com/watch?v=gi5VQBAq-jY",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/dominio-ejercicio-1-g-2/",
+        "texto": "Dominio – Ejercicio 1 g",
+        "youtube": "https://www.youtube.com/watch?v=HUreEfQgvy0",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/dominio-ejercicio-1-h-i-j-k-l-2/",
+        "texto": "Dominio – Ejercicio 1 h i j k l",
+        "youtube": "https://www.youtube.com/watch?v=9p7mGZCjiEw",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/cortes-con-los-ejes-teorico-2/",
+        "texto": "Cortes con los ejes – Teórico",
+        "youtube": "https://www.youtube.com/watch?v=eBuYKqofKpA",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/cortes-con-los-ejes-ejemplos-2/",
+        "texto": "Cortes con los ejes – Ejemplos",
+        "youtube": "https://www.youtube.com/watch?v=qjSqxdTdyJU",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/tabla-de-signos-teorico-2/",
+        "texto": "Tabla de signos – Teórico",
+        "youtube": "https://www.youtube.com/watch?v=MJbMvKLt3Zg",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/tabla-de-signos-ejemplos-2/",
+        "texto": "Tabla de signos – Ejemplos",
+        "youtube": "https://www.youtube.com/watch?v=YlD3NuvCv5Y",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/simetria-teorico-2/",
+        "texto": "Simetría – Teórico",
+        "youtube": "https://www.youtube.com/watch?v=5M_VfQW6Li8",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/paridad-de-una-funcion-concepto-2/",
+        "texto": "Paridad de una función – Concepto",
+        "youtube": "https://www.youtube.com/watch?v=30-PXXQWp90",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/paridad-ejercicio-1-a-b-c-d-2/",
+        "texto": "Paridad – Ejercicio 1 a b c d",
+        "youtube": "https://www.youtube.com/watch?v=EsVQTah9cLk",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/continuidad-teorico-2/",
+        "texto": "Continuidad – Teórico",
+        "youtube": "https://www.youtube.com/watch?v=gYu38T3K7Dk",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/continuidad-ejemplos-2/",
+        "texto": "Continuidad – Ejemplos",
+        "youtube": "https://www.youtube.com/watch?v=tcry9bWoSNg",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/asintotas-teorico-2/",
+        "texto": "Asíntotas – Teórico",
+        "youtube": "https://www.youtube.com/watch?v=PhSMIAWeafI",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/asintotas-verticales-ejemplos-2/",
+        "texto": "Asíntotas verticales – Ejemplos",
+        "youtube": "https://www.youtube.com/watch?v=e18bQzBJ1Jw",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/asintotas-horizontales-ejemplos-2/",
+        "texto": "Asíntotas horizontales – Ejemplos",
+        "youtube": "https://www.youtube.com/watch?v=PAZ5W1nVdDA",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/asintotas-oblicuas-ejemplos-2/",
+        "texto": "Asíntotas oblicuas – Ejemplos",
+        "youtube": "https://www.youtube.com/watch?v=GnmgwapNvOQ",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/maximos-y-minimos-teorico-2/",
+        "texto": "Máximos y mínimos – Teórico",
+        "youtube": "https://www.youtube.com/watch?v=tf83AvgwaKU",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/intervalos-de-crecimiento-y-decrecimiento-teorico-2/",
+        "texto": "Intervalos de crecimiento y decrecimiento – Teórico",
+        "youtube": "https://www.youtube.com/watch?v=pnGkNiRrNrQ",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/maximos-minimos-crecimiento-y-decrecimiento-ejemplo-1-2/",
+        "texto": "Máximos, mínimos, crecimiento y decrecimiento – Ejemplo 1",
+        "youtube": "https://www.youtube.com/watch?v=rKAcXeKhpUc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/maximos-minimos-crecimiento-y-decrecimiento-ejemplo-2-2/",
+        "texto": "Máximos, mínimos, crecimiento y decrecimiento – Ejemplo 2",
+        "youtube": "https://www.youtube.com/watch?v=ME2w5LS2uV4",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/puntos-de-inflexion-teorico-2/",
+        "texto": "Puntos de inflexión – Teórico",
+        "youtube": "https://www.youtube.com/watch?v=HHyZ3YhD-mA",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/concavidad-y-convexidad-teorico-2/",
+        "texto": "Concavidad y convexidad – Teórico",
+        "youtube": "https://www.youtube.com/watch?v=E3xLVxqrOGc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/puntos-de-inflexion-concavidad-y-convexidad-ejemplo-1-2/",
+        "texto": "Puntos de inflexión, concavidad y convexidad – Ejemplo 1",
+        "youtube": "https://www.youtube.com/watch?v=Ez-gkCmL6Tc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/puntos-de-inflexion-concavidad-y-convexidad-ejemplo-2-2/",
+        "texto": "Puntos de inflexión, concavidad y convexidad – Ejemplo 2",
+        "youtube": "https://www.youtube.com/watch?v=yCBjy4H6LFs",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/ejemplo-3-2/",
+        "texto": "Ejemplo 3",
+        "youtube": "https://www.youtube.com/watch?v=IzcysbxEriY",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/relacion-entre-una-funcion-y-sus-derivadas-2/",
+        "texto": "Relación entre una función y sus derivadas",
+        "youtube": "https://www.youtube.com/watch?v=PsNijGHYAG8",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/ejemplo-completo-funcion-racional-parte-1/",
+        "texto": "Ejemplo completo – Función racional – Parte 1",
+        "youtube": "https://www.youtube.com/watch?v=ZqQNIk1jjEQ",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/ejemplo-completo-funcion-racional-parte-2/",
+        "texto": "Ejemplo completo – Función racional – Parte 2",
+        "youtube": "https://www.youtube.com/watch?v=WQvugPEfKMY",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/ejemplo-completo-funcion-racional-parte-3/",
+        "texto": "Ejemplo completo – Función racional – Parte 3",
+        "youtube": "https://www.youtube.com/watch?v=xCsu6kdxy1g",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/ejemplo-completo-funcion-racional-parte-4/",
+        "texto": "Ejemplo completo – Función racional – Parte 4",
+        "youtube": "https://www.youtube.com/watch?v=h50QJ_KCJT8",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/ejemplo-completo-funcion-racional-parte-5/",
+        "texto": "Ejemplo completo – Función racional – Parte 5",
+        "youtube": "https://www.youtube.com/watch?v=bgKTjdkESSU",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/ejemplo-completo-funcion-racional-parte-6/",
+        "texto": "Ejemplo completo – Función racional – Parte 6",
+        "youtube": "https://www.youtube.com/watch?v=-tZUX0Fpkqw",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/ejemplo-completo-funcion-exponencial-parte-1/",
+        "texto": "Ejemplo completo – Función exponencial – Parte 1",
+        "youtube": "https://www.youtube.com/watch?v=cU4GQJH85ZE",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/ejemplo-completo-funcion-exponencial-parte-2/",
+        "texto": "Ejemplo completo – Función exponencial – Parte 2",
+        "youtube": "https://www.youtube.com/watch?v=h_F688iQ66Q",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/ejemplo-completo-funcion-exponencial-parte-3/",
+        "texto": "Ejemplo completo – Función exponencial – Parte 3",
+        "youtube": "https://www.youtube.com/watch?v=f66FnNBklvQ",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/ejemplo-completo-funcion-logaritmica-parte-1/",
+        "texto": "Ejemplo completo – Función logarítmica – Parte 1",
+        "youtube": "https://www.youtube.com/watch?v=XfX6IB6t_Ak",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/ejemplo-completo-funcion-logaritmica-parte-2/",
+        "texto": "Ejemplo completo – Función logarítmica – Parte 2",
+        "youtube": "https://www.youtube.com/watch?v=GH9x1woZd2w",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/ejemplo-completo-funcion-logaritmica-parte-3/",
+        "texto": "Ejemplo completo – Función logarítmica – Parte 3",
+        "youtube": "https://www.youtube.com/watch?v=n1kg06vMuTU",
+        "pdfs": []
+      }
+    ]
+  },
+  {
+    "unidad": "Unidad 5: L’Hopital",
+    "lecciones": [
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/pdfs-10/",
+        "texto": "PDFs",
+        "youtube": null,
+        "pdfs": [
+          {
+            "url": "https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-LHopital.pdf",
+            "texto": "Practico-LHopital.pdf",
+            "descargado": true
+          }
+        ]
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/introduccion-a-los-ejercicios-2/",
+        "texto": "Introducción a los ejercicios",
+        "youtube": "https://www.youtube.com/watch?v=g4PtXfJjBC4",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-0-sobre-0-y-infinito-sobre-infinito-ejercicio-1-a-b-2/",
+        "texto": "Indeterminadas 0 sobre 0 y infinito sobre infinito – Ejercicio 1 a b",
+        "youtube": "https://www.youtube.com/watch?v=yOho6UUvZ5A",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-0-sobre-0-y-infinito-sobre-infinito-ejercicio-1-c-d-2/",
+        "texto": "Indeterminadas 0 sobre 0 y infinito sobre infinito – Ejercicio 1 c d",
+        "youtube": "https://www.youtube.com/watch?v=A2ETYjgCNGU",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-0-por-infinito-ejercicio-2-a-b-2/",
+        "texto": "Indeterminadas 0 por infinito – Ejercicio 2 a b",
+        "youtube": "https://www.youtube.com/watch?v=rQ-zcDq5VTM",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-0-por-infinito-ejercicio-2-c-d-2/",
+        "texto": "Indeterminadas 0 por infinito – Ejercicio 2 c d",
+        "youtube": "https://www.youtube.com/watch?v=s5vLtboBiOM",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-infinito-menos-infinito-ejercicio-3-a-b-2/",
+        "texto": "Indeterminadas infinito menos infinito – Ejercicio 3 a b",
+        "youtube": "https://www.youtube.com/watch?v=qeT5heBelp0",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-infinito-menos-infinito-ejercicio-3-c-d-2/",
+        "texto": "Indeterminadas infinito menos infinito – Ejercicio 3 c d",
+        "youtube": "https://www.youtube.com/watch?v=odoHOFK6KU4",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-1infinito-infinito0-y-00-ejercicio-4-a-2/",
+        "texto": "Indeterminadas 1^infinito, infinito^0 y 0^0 – Ejercicio 4 a",
+        "youtube": "https://www.youtube.com/watch?v=3bYch4IW-FI",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-1infinito-infinito0-y-00-ejercicio-4-b-2/",
+        "texto": "Indeterminadas 1^infinito, infinito^0 y 0^0 – Ejercicio 4 b",
+        "youtube": "https://www.youtube.com/watch?v=Y9pqHSSOP5c",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-1infinito-infinito0-y-00-ejercicio-4-c-2/",
+        "texto": "Indeterminadas 1^infinito, infinito^0 y 0^0 – Ejercicio 4 c",
+        "youtube": "https://www.youtube.com/watch?v=LifmQjBv1dI",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/indeterminadas-1infinito-infinito0-y-00-ejercicio-4-d-2/",
+        "texto": "Indeterminadas 1^infinito, infinito^0 y 0^0 – Ejercicio 4 d",
+        "youtube": "https://www.youtube.com/watch?v=2YYfqnoteZU",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/introduccion-y-demostracion-2/",
+        "texto": "Introducción y demostración",
+        "youtube": "https://www.youtube.com/watch?v=29RhUfKgBIM",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/transformacion-de-la-indeterminada-0-por-infinito-2/",
+        "texto": "Transformación de la indeterminada 0 por infinito",
+        "youtube": "https://www.youtube.com/watch?v=hmTHePejsOA",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/transformacion-de-la-indeterminada-infinito-menos-infinito-2/",
+        "texto": "Transformación de la indeterminada infinito menos infinito",
+        "youtube": "https://www.youtube.com/watch?v=d03ii9Qcogc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/transformacion-de-las-indeterminadas-1infinito-infinito0-y-00-2/",
+        "texto": "Transformación de las indeterminadas 1^infinito, infinito^0 y 0^0",
+        "youtube": "https://www.youtube.com/watch?v=n2hdCPrx6-k",
+        "pdfs": []
+      }
+    ]
+  },
+  {
+    "unidad": "Unidad 6: Integrales",
+    "lecciones": [
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/pdfs-11/",
+        "texto": "PDFs",
+        "youtube": null,
+        "pdfs": [
+          {
+            "url": "https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-1-Integrales-por-descomposicion-y-sustitucion.pdf",
+            "texto": "Practico-1-Integrales-por-descomposicion-y-sustitucion.pdf",
+            "descargado": true
+          },
+          {
+            "url": "https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-2-Integrales-por-partes.pdf",
+            "texto": "Practico-2-Integrales-por-partes.pdf",
+            "descargado": true
+          },
+          {
+            "url": "https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-4-Integrales-trigonometricas-y-por-sustitucion-trigonometrica.pdf",
+            "texto": "Practico-4-Integrales-trigonometricas-y-por-sustitucion-trigonometrica.pdf",
+            "descargado": true
+          },
+          {
+            "url": "https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-5-Integrales-irracionales-y-diferenciales-binomias.pdf",
+            "texto": "Practico-5-Integrales-irracionales-y-diferenciales-binomias.pdf",
+            "descargado": true
+          },
+          {
+            "url": "https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-3-Integrales-racionales-1.pdf",
+            "texto": "Practico-3-Integrales-racionales-1.pdf",
+            "descargado": true
+          }
+        ]
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/teoria-concepto-2/",
+        "texto": "Teoría – Concepto",
+        "youtube": "https://www.youtube.com/watch?v=WitrJf9vO_4",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/teoria-propiedades-2/",
+        "texto": "Teoría – Propiedades",
+        "youtube": "https://www.youtube.com/watch?v=lht-bzrD_Ak",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/descomposicion-ejercicios-a-b-2/",
+        "texto": "Descomposición – Ejercicios a b",
+        "youtube": "https://www.youtube.com/watch?v=zMx6Lo6Ihtc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/decomposicion-ejercicios-c-d-2/",
+        "texto": "Decomposición – Ejercicios c d",
+        "youtube": "https://www.youtube.com/watch?v=5vzjzmgDzwk",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/sustitucion-ejercicios-a-b-c-d-2/",
+        "texto": "Sustitución – Ejercicios a b c d",
+        "youtube": "https://www.youtube.com/watch?v=fFbquGsI5BU",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/sustitucion-ejercicios-e-f-2/",
+        "texto": "Sustitución – Ejercicios e f",
+        "youtube": "https://www.youtube.com/watch?v=UQwe5hmgBg8",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/sustitucion-ejercicios-g-h-2/",
+        "texto": "Sustitución – Ejercicios g h",
+        "youtube": "https://www.youtube.com/watch?v=C0hrdmLAJZY",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/sustitucion-ejercicios-i-j-2/",
+        "texto": "Sustitución – Ejercicios i j",
+        "youtube": "https://www.youtube.com/watch?v=H2CfHJJjDEY",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/por-partes-demostracion-de-la-formula-2/",
+        "texto": "Por partes – Demostración de la fórmula",
+        "youtube": "https://www.youtube.com/watch?v=H4_8G1Z422M",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/por-partes-regla-ilate-2/",
+        "texto": "Por partes – Regla ILATE",
+        "youtube": "https://www.youtube.com/watch?v=tNCNenxPyoM",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/por-partes-ejercicios-a-b-c-2/",
+        "texto": "Por partes – Ejercicios a b c",
+        "youtube": "https://www.youtube.com/watch?v=1T13ErDgInc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/valoracion-y-resena-21/",
+        "texto": "Valoración y reseña",
+        "youtube": "https://www.youtube.com/watch?v=Rp5ZkRnLaRg",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/por-partes-ejercicios-d-e-f-2/",
+        "texto": "Por partes – Ejercicios d e f",
+        "youtube": "https://www.youtube.com/watch?v=q4F_on9fQmc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/por-partes-ejercicios-g-h-2/",
+        "texto": "Por partes – Ejercicios g h",
+        "youtube": "https://www.youtube.com/watch?v=p6OYp86VLBM",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/por-partes-ejercicios-i-j-2/",
+        "texto": "Por partes – Ejercicios i j",
+        "youtube": "https://www.youtube.com/watch?v=ZlJuXfnSnMc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/por-partes-ejercicio-k-2/",
+        "texto": "Por partes – Ejercicio k",
+        "youtube": "https://www.youtube.com/watch?v=K8M9WCCP2M4",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/por-partes-ejercicio-l-2/",
+        "texto": "Por partes – Ejercicio l",
+        "youtube": "https://www.youtube.com/watch?v=o2QTiiA9UGw",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/por-partes-ejercicio-m-2/",
+        "texto": "Por partes – Ejercicio m",
+        "youtube": "https://www.youtube.com/watch?v=Ryfi87nLEG0",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/por-partes-ejercicio-n-2/",
+        "texto": "Por partes – Ejercicio n",
+        "youtube": "https://www.youtube.com/watch?v=dFqiDzNodzM",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/racionales-denominador-de-primer-grado-ejercicios-a-b-c-2/",
+        "texto": "Racionales – Denominador de primer grado – Ejercicios a b c",
+        "youtube": "https://www.youtube.com/watch?v=aJrbJdRaqHg",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/racionales-raices-reales-y-distintas-ejercicio-a-2/",
+        "texto": "Racionales – Raíces reales y distintas – Ejercicio a",
+        "youtube": "https://www.youtube.com/watch?v=zT1CgetBvTs",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/racionales-raices-reales-y-distintas-ejercicio-b-2/",
+        "texto": "Racionales – Raíces reales y distintas – Ejercicio b",
+        "youtube": "https://www.youtube.com/watch?v=qqOxJFbsOgA",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/racionales-raices-reales-y-distintas-ejercicio-c-2/",
+        "texto": "Racionales – Raíces reales y distintas – Ejercicio c",
+        "youtube": "https://www.youtube.com/watch?v=XHohsui8J5Q",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/racionales-raices-reales-y-multiples-ejercicio-a-2/",
+        "texto": "Racionales – Raíces reales y múltiples – Ejercicio a",
+        "youtube": "https://www.youtube.com/watch?v=xHh8ZHXqy7E",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/racionales-raices-reales-y-multiples-ejercicio-b-2/",
+        "texto": "Racionales – Raíces reales y múltiples – Ejercicio b",
+        "youtube": "https://www.youtube.com/watch?v=08TYme-S_-Q",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/racionales-raices-reales-y-multiples-ejercicio-c-2/",
+        "texto": "Racionales – Raíces reales y múltiples – Ejercicio c",
+        "youtube": "https://www.youtube.com/watch?v=rBA7_fONJ4A",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/racionales-raices-imaginarias-numerador-constante-y-denominador-de-segundo-grado-incompleto-ejercicio-a-2/",
+        "texto": "Racionales – Raíces imaginarias – Numerador constante y denominador de segundo grado incompleto – Ejercicio a",
+        "youtube": "https://www.youtube.com/watch?v=nzXDfq0kt9E",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/racionales-raices-imaginarias-numerador-constante-y-denominador-de-segundo-grado-incompleto-ejercicio-b-2/",
+        "texto": "Racionales – Raíces imaginarias – Numerador constante y denominador de segundo grado incompleto – Ejercicio b",
+        "youtube": "https://www.youtube.com/watch?v=9QlZQlcwal4",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/racionales-raices-imaginarias-numerador-constante-y-denominador-de-segundo-grado-completo-ejercicio-a-2/",
+        "texto": "Racionales – Raíces imaginarias – Numerador constante y denominador de segundo grado completo – Ejercicio a",
+        "youtube": "https://www.youtube.com/watch?v=p4mLlWfd3T8",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/racionales-raices-imaginarias-numerador-constante-y-denominador-de-segundo-grado-completo-ejercicio-b-2/",
+        "texto": "Racionales – Raíces imaginarias – Numerador constante y denominador de segundo grado completo – Ejercicio b",
+        "youtube": "https://www.youtube.com/watch?v=n9QEZsH6VBw",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/racionales-raices-imaginarias-numerador-constante-y-denominador-de-segundo-grado-completo-ejercicio-c-2/",
+        "texto": "Racionales – Raíces imaginarias – Numerador constante y denominador de segundo grado completo – Ejercicio c",
+        "youtube": "https://www.youtube.com/watch?v=tGL19uE7kxM",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/racionales-raices-imaginarias-numerador-de-primer-grado-y-denominador-de-segundo-grado-completo-ejercicio-a-2/",
+        "texto": "Racionales – Raíces imaginarias – Numerador de primer grado y denominador de segundo grado completo – Ejercicio a",
+        "youtube": "https://www.youtube.com/watch?v=imwuriIW7Xw",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/racionales-raices-imaginarias-numerador-de-primer-grado-y-denominador-de-segundo-grado-completo-ejericio-b/",
+        "texto": "Racionales – Raíces imaginarias – Numerador de primer grado y denominador de segundo grado completo – Ejericio b",
+        "youtube": "https://www.youtube.com/watch?v=y59JgqLtObc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/racionales-grado-del-numerador-mayor-que-el-del-denominador-demostracion-de-formula-2/",
+        "texto": "Racionales – Grado del numerador mayor que el del denominador – Demostración de fórmula",
+        "youtube": "https://www.youtube.com/watch?v=5X_wzOktgA0",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/racionales-grado-del-numerador-mayor-que-el-del-denominador-ejercicio-a-2/",
+        "texto": "Racionales – Grado del numerador mayor que el del denominador – Ejercicio a",
+        "youtube": "https://www.youtube.com/watch?v=Krdml7eoKes",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/racionales-grado-del-numerador-mayor-que-el-del-denominador-ejercicio-b-2/",
+        "texto": "Racionales – Grado del numerador mayor que el del denominador – Ejercicio b",
+        "youtube": "https://www.youtube.com/watch?v=4PFy3Rk-0OE",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/racionales-grado-del-numerador-mayor-que-el-del-denominador-ejercicio-c-2/",
+        "texto": "Racionales – Grado del numerador mayor que el del denominador – Ejercicio c",
+        "youtube": "https://www.youtube.com/watch?v=z_8S5A5mnBk",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/trigonometricas-ejercicios-a-b-c-2/",
+        "texto": "Trigonométricas – Ejercicios a b c",
+        "youtube": "https://www.youtube.com/watch?v=pA6hDb9WjB4",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/trigonometricas-ejercicio-d-2/",
+        "texto": "Trigonométricas – Ejercicio d",
+        "youtube": "https://www.youtube.com/watch?v=OYajqEmqkLk",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/trigonometricas-ejercicios-e-f-2/",
+        "texto": "Trigonométricas – Ejercicios e f",
+        "youtube": "https://www.youtube.com/watch?v=jP6NOgKG7zE",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/sustitucion-trigonometrica-ejercicio-a-2/",
+        "texto": "Sustitución trigonométrica – Ejercicio a",
+        "youtube": "https://www.youtube.com/watch?v=q6R5b_dkHBk",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/sustitucion-trigonometrica-ejercicio-b-2/",
+        "texto": "Sustitución trigonométrica – Ejercicio b",
+        "youtube": "https://www.youtube.com/watch?v=pH_7-zg49OI",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/sustitucion-trigonometrica-ejercicio-c-2/",
+        "texto": "Sustitución trigonométrica – Ejercicio c",
+        "youtube": "https://www.youtube.com/watch?v=qvHPHR4l2JY",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/irracionales-ejercicio-a-2/",
+        "texto": "Irracionales – Ejercicio a",
+        "youtube": "https://www.youtube.com/watch?v=V7d7E3WqUeE",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/irracionales-ejercicio-b-2/",
+        "texto": "Irracionales – Ejercicio b",
+        "youtube": "https://www.youtube.com/watch?v=60iLlWwmPIg",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/irracionales-ejercicio-c-2/",
+        "texto": "Irracionales – Ejercicio c",
+        "youtube": "https://www.youtube.com/watch?v=hCXNNTlxakQ",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/diferenciales-binomias-ejercicio-a-2/",
+        "texto": "Diferenciales binomias – Ejercicio a",
+        "youtube": "https://www.youtube.com/watch?v=fUAD-l6Ib1g",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/diferenciales-binomias-ejercicio-b-2/",
+        "texto": "Diferenciales binomias – Ejercicio b",
+        "youtube": "https://www.youtube.com/watch?v=3a1vM4oDNmY",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/diferenciales-binomias-ejercicio-c-2/",
+        "texto": "Diferenciales binomias – Ejercicio c",
+        "youtube": "https://www.youtube.com/watch?v=oGHZHp3PHPQ",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/diferenciales-binomias-ejercicio-d-2/",
+        "texto": "Diferenciales binomias – Ejercicio d",
+        "youtube": "https://www.youtube.com/watch?v=Y3YxZSw1xLU",
+        "pdfs": []
+      }
+    ]
+  },
+  {
+    "unidad": "Unidad 7: Integrales definidas",
+    "lecciones": [
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/pdfs-12/",
+        "texto": "PDFs",
+        "youtube": null,
+        "pdfs": [
+          {
+            "url": "https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-Integrales-definidas-Areas.pdf",
+            "texto": "Practico-Integrales-definidas-Areas.pdf",
+            "descargado": false
+          },
+          {
+            "url": "https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-Solidos-de-revolucion.pdf",
+            "texto": "Practico-Solidos-de-revolucion.pdf",
+            "descargado": true
+          }
+        ]
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/integrales-definidas-calculo-de-areas-inferiores-y-superiores-2/",
+        "texto": "Integrales definidas – Cálculo de áreas inferiores y superiores",
+        "youtube": "https://www.youtube.com/watch?v=Z8sEFcfvB10",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/suma-de-riemann-parte-1-2/",
+        "texto": "Suma de Riemann – Parte 1",
+        "youtube": "https://www.youtube.com/watch?v=T2pyVIURRzs",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/suma-de-riemann-parte-2-2/",
+        "texto": "Suma de Riemann – Parte 2",
+        "youtube": "https://www.youtube.com/watch?v=Zee5UHY2N28",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/propiedades-de-la-integral-definida-2/",
+        "texto": "Propiedades de la integral definida",
+        "youtube": "https://www.youtube.com/watch?v=yvtQCVF8WIc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/teorema-del-valor-medio-del-calculo-integral-2/",
+        "texto": "Teorema del valor medio del cálculo integral",
+        "youtube": "https://www.youtube.com/watch?v=nmPFI22Q7P0",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/teorema-fundamental-del-calculo-integral-parte-1-2/",
+        "texto": "Teorema fundamental del cálculo integral – Parte 1",
+        "youtube": "https://www.youtube.com/watch?v=IA8_nd2wgv8",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/teorema-fundamental-del-calculo-integral-parte-2-2/",
+        "texto": "Teorema fundamental del cálculo integral – Parte 2",
+        "youtube": "https://www.youtube.com/watch?v=WzyHmdDST_w",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/regla-de-barrow-parte-1-2/",
+        "texto": "Regla de Barrow – Parte 1",
+        "youtube": "https://www.youtube.com/watch?v=zJcuaOlBZNs",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/regla-de-barrow-parte-2-2/",
+        "texto": "Regla de Barrow – Parte 2",
+        "youtube": "https://www.youtube.com/watch?v=bmAkrY1JU8I",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/area-bajo-la-curva-ejercicio-a-2/",
+        "texto": "Área bajo la curva – Ejercicio a",
+        "youtube": "https://www.youtube.com/watch?v=hnk9dpaGoEU",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/area-bajo-la-curva-ejercicio-b-2/",
+        "texto": "Área bajo la curva – Ejercicio b",
+        "youtube": "https://www.youtube.com/watch?v=C1RLZufk9gc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/valoracion-y-resena-22/",
+        "texto": "Valoración y reseña",
+        "youtube": "https://www.youtube.com/watch?v=svzpPkvOrqI",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/area-bajo-la-curva-ejercicio-c-2/",
+        "texto": "Área bajo la curva – Ejercicio c",
+        "youtube": "https://www.youtube.com/watch?v=R0T20Ye6EOw",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/area-bajo-la-curva-en-funciones-con-paridad-2/",
+        "texto": "Área bajo la curva en funciones con paridad",
+        "youtube": "https://www.youtube.com/watch?v=tDWgoNQ8ORQ",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/area-bajo-la-curva-ejercicios-d-y-e-2/",
+        "texto": "Área bajo la curva – Ejercicios d y e",
+        "youtube": "https://www.youtube.com/watch?v=5nt9ckJpEeo",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/area-bajo-la-curva-ejercicio-f-2/",
+        "texto": "Área bajo la curva – Ejercicio f",
+        "youtube": "https://www.youtube.com/watch?v=sVJN6OrBAzM",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/area-bajo-la-curva-ejercicio-g-2/",
+        "texto": "Área bajo la curva – Ejercicio g",
+        "youtube": "https://www.youtube.com/watch?v=uv5tIxoO_90",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/area-bajo-la-curva-ejercicio-h-2/",
+        "texto": "Área bajo la curva – Ejercicio h",
+        "youtube": "https://www.youtube.com/watch?v=gb5BLhabBF0",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/area-bajo-la-curva-ejercicio-i-2/",
+        "texto": "Área bajo la curva – Ejercicio i",
+        "youtube": "https://www.youtube.com/watch?v=7CQfMQpXBIQ",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/area-bajo-la-curva-ejercicio-j-2/",
+        "texto": "Área bajo la curva – Ejercicio j",
+        "youtube": "https://www.youtube.com/watch?v=zu1XBtI2PUg",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/area-entre-curvas-ejercicio-a-2/",
+        "texto": "Área entre curvas – Ejercicio a",
+        "youtube": "https://www.youtube.com/watch?v=F9NRAJseTWc",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/area-entre-curvas-ejercicio-b-2/",
+        "texto": "Área entre curvas – Ejercicio b",
+        "youtube": "https://www.youtube.com/watch?v=mAEa1vWsfPk",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/area-entre-curvas-ejercicio-c-2/",
+        "texto": "Área entre curvas – Ejercicio c",
+        "youtube": "https://www.youtube.com/watch?v=0IOkx1PbVCw",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/area-entre-curvas-ejercicio-d-2/",
+        "texto": "Área entre curvas – Ejercicio d",
+        "youtube": "https://www.youtube.com/watch?v=-hrDbavX0Mk",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/area-entre-curvas-ejercicio-e-2/",
+        "texto": "Área entre curvas – Ejercicio e",
+        "youtube": "https://www.youtube.com/watch?v=Eelv9jLJGb8",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/area-entre-curvas-ejercicio-f-2/",
+        "texto": "Área entre curvas – Ejercicio f",
+        "youtube": "https://www.youtube.com/watch?v=r3gmsKO9ugg",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/volumen-de-solido-de-revolucion-concepto-y-desarrollo-de-formula-2/",
+        "texto": "Volumen de sólido de revolución – Concepto y desarrollo de fórmula",
+        "youtube": "https://www.youtube.com/watch?v=c0rQXqh2JfA",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/volumen-de-solido-de-revolucion-ejercicio-1-a-2/",
+        "texto": "Volumen de sólido de revolución – Ejercicio 1 a",
+        "youtube": "https://www.youtube.com/watch?v=NC3sSXh6Eug",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/volumen-de-solido-de-revolucion-ejercicio-1-b-2/",
+        "texto": "Volumen de sólido de revolución – Ejercicio 1 b",
+        "youtube": "https://www.youtube.com/watch?v=0I4hHYSwy3E",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/volumen-de-solido-de-revolucion-ejercicio-1-c-2/",
+        "texto": "Volumen de sólido de revolución – Ejercicio 1 c",
+        "youtube": "https://www.youtube.com/watch?v=af9eGlWg48g",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/volumen-de-solido-de-revolucion-ejercicios-1-d-e-2/",
+        "texto": "Volumen de sólido de revolución – Ejercicios 1 d e",
+        "youtube": "https://www.youtube.com/watch?v=RQ1Oc0eqIAQ",
+        "pdfs": []
+      }
+    ]
+  },
+  {
+    "unidad": "Unidad 8: Integrales impropias",
+    "lecciones": [
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/pdfs-13/",
+        "texto": "PDFs",
+        "youtube": null,
+        "pdfs": [
+          {
+            "url": "https://laacademiavirtual.com.ar/wp-content/uploads/2025/05/Practico-Integrales-impropias.pdf",
+            "texto": "Practico-Integrales-impropias.pdf",
+            "descargado": true
+          }
+        ]
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/integrales-impropias-concepto-2/",
+        "texto": "Integrales impropias – Concepto",
+        "youtube": "https://www.youtube.com/watch?v=D1jKmSkOMgY",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/integrales-impropias-ejercicio-1-a-b-2/",
+        "texto": "Integrales impropias – Ejercicio 1 a b",
+        "youtube": "https://www.youtube.com/watch?v=dfsp30fZL_E",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/integrales-impropias-ejercicio-1-c-d-e-2/",
+        "texto": "Integrales impropias – Ejercicio 1 c d e",
+        "youtube": "https://www.youtube.com/watch?v=w4YpdlfDm10",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/integrales-impropias-ejercicio-1-f-2/",
+        "texto": "Integrales impropias – Ejercicio 1 f",
+        "youtube": "https://www.youtube.com/watch?v=51_5Qkzk40w",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/integrales-impropias-ejercicio-1-g-2/",
+        "texto": "Integrales impropias – Ejercicio 1 g",
+        "youtube": "https://www.youtube.com/watch?v=ZU4wyQywEc8",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/integrales-impropias-ejercicio-1-h-i-2/",
+        "texto": "Integrales impropias – Ejercicio 1 h i",
+        "youtube": "https://www.youtube.com/watch?v=g57NtDXVtyg",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/integrales-impropias-ejercicio-1-j-2/",
+        "texto": "Integrales impropias – Ejercicio 1 j",
+        "youtube": "https://www.youtube.com/watch?v=PIisRGCieLs",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/integrales-impropias-ejercicio-1-j-3/",
+        "texto": "Integrales impropias – Ejercicio 1 j",
+        "youtube": "https://www.youtube.com/watch?v=PIisRGCieLs",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/metodo-de-comparacion-2/",
+        "texto": "Método de comparación",
+        "youtube": "https://www.youtube.com/watch?v=Cl61nCARk3A",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/integrales-impropias-por-comparacion-ejercicio-2-a-b-2/",
+        "texto": "Integrales impropias por comparación – Ejercicio 2 a b",
+        "youtube": "https://www.youtube.com/watch?v=YBeQqWL2fMA",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/integrales-impropias-por-comparacion-ejercicio-2-c-d-2/",
+        "texto": "Integrales impropias por comparación – Ejercicio 2 c d",
+        "youtube": "https://www.youtube.com/watch?v=DfVTvC-ZpW4",
+        "pdfs": []
+      },
+      {
+        "href": "https://laacademiavirtual.com.ar/curso/analisis-matematico-i-utn-frc/leccion/integrales-impropias-por-comparacion-ejercicio-2-e-f-2/",
+        "texto": "Integrales impropias por comparación – Ejercicio 2 e f",
+        "youtube": "https://www.youtube.com/watch?v=hL6zIRxbZWc",
+        "pdfs": []
+      }
+    ]
+  }
+]
